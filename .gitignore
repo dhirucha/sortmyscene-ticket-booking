@@ -1,0 +1,33 @@
+# General
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node & npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build output
+build/
+/dist/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.*
+
+# IDE & editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+
+# Misc
+*.tgz
